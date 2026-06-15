@@ -1,0 +1,6 @@
+{
+  "name": "Decentralized Landing Page",
+  "description": "A modern, high-performance landing page section with video background and animated logo marquee.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
